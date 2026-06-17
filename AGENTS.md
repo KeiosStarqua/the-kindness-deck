@@ -119,6 +119,7 @@ bun run build
 |------|-------|
 | `AGENTS.md` (root) | DOX rail, project contract, design system pointer |
 | `DESIGN.md` | Design tokens, brand, components — required for all UI work |
+| `app/AGENTS.md` | App Router routes, shell, component ownership — see child doc |
 | `app/` | Next.js App Router pages and global styles |
 | `stitch_positive_deed_deck/` | Stitch HTML/PNG screen references (not production code) |
 | `public/` | Static assets |
