@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+
+<html lang="vi"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Bộ bài Thẻ Tích Cực - Home</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;600;700&amp;family=Quicksand:wght@600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-tertiary": "#ffffff",
+                        "inverse-primary": "#95d4b3",
+                        "on-surface": "#1d1b18",
+                        "on-background": "#1d1b18",
+                        "primary-container": "#2d6a4f",
+                        "primary-fixed-dim": "#95d4b3",
+                        "primary": "#0f5238",
+                        "on-primary-container": "#a8e7c5",
+                        "primary-fixed": "#b1f0ce",
+                        "secondary-container": "#ff85a1",
+                        "on-primary": "#ffffff",
+                        "inverse-on-surface": "#f6f0ea",
+                        "outline-variant": "#bfc9c1",
+                        "on-tertiary-container": "#b4deff",
+                        "on-secondary-fixed-variant": "#81233f",
+                        "secondary-fixed": "#ffd9df",
+                        "on-tertiary-fixed": "#001e2e",
+                        "on-secondary-container": "#781b38",
+                        "tertiary-fixed": "#c8e6ff",
+                        "secondary-fixed-dim": "#ffb1c0",
+                        "on-error": "#ffffff",
+                        "surface-container": "#f3ede7",
+                        "surface-dim": "#dfd9d3",
+                        "surface-container-high": "#ede7e1",
+                        "on-primary-fixed-variant": "#0e5138",
+                        "on-primary-fixed": "#002114",
+                        "on-secondary-fixed": "#3f0016",
+                        "on-secondary": "#ffffff",
+                        "background": "#fff8f2",
+                        "surface": "#fff8f2",
+                        "inverse-surface": "#33302c",
+                        "on-tertiary-fixed-variant": "#004c6d",
+                        "outline": "#707973",
+                        "surface-container-lowest": "#ffffff",
+                        "secondary": "#a03b56",
+                        "tertiary-container": "#006590",
+                        "surface-container-low": "#f9f2ec",
+                        "surface-container-highest": "#e8e1db",
+                        "tertiary-fixed-dim": "#87ceff",
+                        "tertiary": "#004c6e",
+                        "surface-variant": "#e8e1db",
+                        "surface-bright": "#fff8f2",
+                        "error": "#ba1a1a",
+                        "error-container": "#ffdad6",
+                        "on-surface-variant": "#404943",
+                        "on-error-container": "#93000a",
+                        "surface-tint": "#2c694e"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "gutter": "20px",
+                        "xs": "4px",
+                        "unit": "4px",
+                        "sm": "8px",
+                        "xxl": "64px",
+                        "xl": "40px",
+                        "lg": "24px",
+                        "md": "16px",
+                        "container-max": "1200px"
+                    },
+                    "fontFamily": {
+                        "label-lg": ["Nunito Sans"],
+                        "headline-md": ["Quicksand"],
+                        "body-md": ["Nunito Sans"],
+                        "body-lg": ["Nunito Sans"],
+                        "headline-lg": ["Quicksand"],
+                        "headline-lg-mobile": ["Quicksand"],
+                        "label-md": ["Nunito Sans"],
+                        "display": ["Quicksand"]
+                    },
+                    "fontSize": {
+                        "label-lg": ["14px", { "lineHeight": "20px", "letterSpacing": "0.05em", "fontWeight": "700" }],
+                        "headline-md": ["24px", { "lineHeight": "32px", "fontWeight": "600" }],
+                        "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+                        "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }],
+                        "headline-lg": ["32px", { "lineHeight": "40px", "fontWeight": "700" }],
+                        "headline-lg-mobile": ["28px", { "lineHeight": "36px", "fontWeight": "700" }],
+                        "label-md": ["12px", { "lineHeight": "16px", "fontWeight": "600" }],
+                        "display": ["48px", { "lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body { background-color: #fff8f2; /* Custom surface color to ensure full coverage */ }
+        .noise-bg {
+            background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)' opacity='0.05'/%3E%3C/svg%3E");
+        }
+        .card-shadow {
+            box-shadow: 0 4px 6px -1px rgba(0,0,0,0.05), 0 10px 15px -3px rgba(0,0,0,0.03);
+        }
+        .hover-lift {
+            transition: transform 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+        }
+        .hover-lift:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 10px 15px -3px rgba(0,0,0,0.1), 0 4px 6px -2px rgba(0,0,0,0.05);
+        }
+        
+        /* Card Deck Animations */
+        @keyframes float-1 { 0%, 100% { transform: translateY(0) rotate(-2deg); } 50% { transform: translateY(-10px) rotate(-3deg); } }
+        @keyframes float-2 { 0%, 100% { transform: translateY(0) rotate(2deg); } 50% { transform: translateY(-8px) rotate(3deg); } }
+        @keyframes float-3 { 0%, 100% { transform: translateY(0) scale(1); } 50% { transform: translateY(-12px) scale(1.02); } }
+        
+        .deck-card-1 { animation: float-1 6s ease-in-out infinite; }
+        .deck-card-2 { animation: float-2 5s ease-in-out infinite 1s; }
+        .deck-card-top { animation: float-3 4s ease-in-out infinite 0.5s; z-index: 10; }
+        
+        /* Organic Shapes */
+        .blob-bg {
+            position: absolute;
+            filter: blur(80px);
+            opacity: 0.4;
+            z-index: -1;
+            border-radius: 50%;
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface font-body-md min-h-screen flex flex-col noise-bg relative overflow-x-hidden">
+<!-- Decorative Background Blobs -->
+<div class="blob-bg bg-primary-fixed w-[400px] h-[400px] -top-20 -left-20"></div>
+<div class="blob-bg bg-secondary-fixed w-[300px] h-[300px] top-[30%] -right-10"></div>
+<div class="blob-bg bg-tertiary-fixed w-[500px] h-[500px] -bottom-40 left-[20%]"></div>
+<!-- TopAppBar -->
+<header class="bg-surface dark:bg-surface docked full-width top-0 bg-surface-container-low dark:bg-surface-container shadow-sm fixed top-0 left-0 w-full z-50 flex justify-between items-center px-gutter py-md max-w-container-max mx-auto">
+<div class="font-headline-md text-headline-md font-bold text-primary dark:text-primary-fixed-dim">
+            Bộ bài Thẻ Tích Cực
+        </div>
+<!-- Desktop Nav -->
+<nav class="hidden md:flex space-x-lg">
+<a class="text-primary dark:text-primary-fixed-dim border-b-2 border-primary font-bold pb-1 text-label-lg font-label-lg transition-transform translate-y-0.5" href="#">Home</a>
+<a class="text-on-surface-variant dark:text-outline font-medium pb-1 text-label-lg font-label-lg hover:text-primary-container transition-colors duration-200" href="#">History</a>
+</nav>
+<div class="flex items-center space-x-md">
+<div class="flex items-center text-on-surface-variant font-label-md text-label-md">
+<span class="material-symbols-outlined text-[18px] mr-1 text-secondary">local_fire_department</span>
+                Streak: 5
+            </div>
+<div class="bg-primary-container text-on-primary-container px-3 py-1 rounded-full font-label-md text-label-md font-bold flex items-center">
+<span class="material-symbols-outlined text-[16px] mr-1">stars</span>
+                250 pts
+            </div>
+</div>
+</header>
+<!-- Main Content Canvas -->
+<main class="flex-grow pt-[88px] pb-[100px] md:pb-xl flex flex-col items-center justify-center px-gutter relative z-10">
+<!-- Header Text -->
+<div class="text-center mb-xl max-w-2xl mt-lg">
+<h1 class="font-display text-display text-primary mb-sm">Một hành động nhỏ,<br/>một ngày rực rỡ</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-md mx-auto">Mỗi thẻ bài là một gợi ý để bạn mang lại niềm vui cho bản thân và những người xung quanh.</p>
+</div>
+<!-- The Deck Area -->
+<div class="relative w-full max-w-[340px] h-[480px] mb-xl flex items-center justify-center cursor-pointer group" id="drawCardArea">
+<!-- Shadow Base -->
+<div class="absolute bottom-[-20px] w-[280px] h-[40px] bg-black/10 blur-xl rounded-[100%]"></div>
+<!-- Bottom Card -->
+<div class="absolute w-[280px] h-[400px] bg-surface-container-high rounded-xl border border-surface-container-highest card-shadow deck-card-1 rotate-[-4deg] left-2">
+<div class="w-full h-full rounded-xl overflow-hidden opacity-30">
+<div class="bg-cover bg-center w-full h-full" data-alt="Intricate, delicate line-art pattern forming a gentle organic mandala or subtle geometric shapes on a light cream background, representing the back of a beautifully crafted tarot-style card in a tactile minimalist style. The color palette is composed of soft creams, subtle greens, and muted terracotta tones, evoking calm and mindfulness." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuB6Wux0F-HnR_y_buORC1KgQY-mJVQXs90Yvm4DgLhMq7P0dPG0bHbYto8H-YmzOXpCr7N79IO_NHKkZ44sJxNmvnLgKcIQmByO7C5PYPEp878E6cK1Cj0Bq0Xt-XLW9C740F6YHN1Df78a4CKKApHXzh6FLQc-LweN4bW7aQ4QRh5oINdMgpPTy1NBEPrvpXm63ybE922O9UExugDL79MgF3EfatbfnljOPwnfuF_5pmOOV8W7nf-oQitxzn62ZXlckUjQbZVJxF8g')"></div>
+</div>
+</div>
+<!-- Middle Card -->
+<div class="absolute w-[280px] h-[400px] bg-surface-container rounded-xl border border-outline-variant card-shadow deck-card-2 rotate-[4deg] right-2">
+<div class="w-full h-full rounded-xl overflow-hidden opacity-50">
+<div class="bg-cover bg-center w-full h-full" data-alt="Intricate, delicate line-art pattern forming a gentle organic mandala or subtle geometric shapes on a light cream background, representing the back of a beautifully crafted tarot-style card in a tactile minimalist style. The color palette is composed of soft creams, subtle greens, and muted terracotta tones, evoking calm and mindfulness." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAXtlj8qBXtmlengGhRF7hF42pKvDqzSsbqXhGWOyvlkgSu3It10XgPTBmfZa0lFimqanRgTyKqWetkTNMyzdmhtGzD_jR7v02SgtHqI1B6YXhuUyXkkoYhO5t74ATUFv_wTcPvF36hHMk-yXs9QmV3WRvGS-ixZEpOhyPL5AJm9PDDiG02M6T2YqGtyqe4TzMQP1bYaLqFgQboXpSJE0kV3_drMnm7iJZZQcTDk6QheGbGCgFb6WdUw0Sku9j1mO_WiZPsXUIDH-08')"></div>
+</div>
+</div>
+<!-- Top Card (The active one) -->
+<div class="absolute w-[290px] h-[420px] bg-surface-container-lowest rounded-xl border border-primary/10 shadow-[0_10px_30px_-5px_rgba(45,106,79,0.15)] deck-card-top group-hover:-translate-y-4 transition-transform duration-500 overflow-hidden" style="transform-origin: bottom center;">
+<div class="absolute inset-1 border-2 border-primary/5 rounded-lg pointer-events-none"></div>
+<div class="w-full h-full flex flex-col items-center justify-center p-6 relative">
+<!-- Subtle pattern bg -->
+<div class="absolute inset-0 opacity-80" data-alt="High-quality, detailed illustration of an elegant card back design. It features a central circular motif with soft, organic leaf and sunray patterns expanding outwards. The style is modern, vector-based tactile minimalism. The color palette uses deep emerald green and soft cream, with very subtle metallic gold accents. It feels premium and mindful." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCiVVl7HQw9K385xoaPGi331wpII0HDX17k1FyzkYI8p4sQ8rGoyMyjrdvkYlsf8XQYDj_8Rhwk4Bp2GisAW8qm5AY8gRavb7S8zQfThR7IMGwMlAQF8dB0QN9pDAgIOtrADKrh6ymgvrpB1C04MaGQ0PJBNQGCgXyxN6DegcJX3EtNGjyF9pdJsm13MOJf1QSK141VDpJx_ZnprOxwqPh9vjXgY-A7WHQOEmsbz2vbBFbeBiF4xuxwB_ZPcyUJgwcr6fTT8wtOPzQw')"></div>
+<div class="bg-surface/80 backdrop-blur-sm px-6 py-4 rounded-xl text-center shadow-sm border border-surface-container-highest mt-auto mb-10 z-10">
+<span class="font-headline-md text-headline-md text-primary block mb-1">Rút một thẻ</span>
+<span class="font-body-md text-body-md text-on-surface-variant">Cho hôm nay</span>
+</div>
+</div>
+</div>
+<!-- Sparkles -->
+<span class="material-symbols-outlined absolute top-10 right-0 text-secondary-container text-4xl animate-pulse opacity-0 group-hover:opacity-100 transition-opacity">spark</span>
+<span class="material-symbols-outlined absolute bottom-20 left-4 text-tertiary-fixed text-2xl animate-pulse delay-150 opacity-0 group-hover:opacity-100 transition-opacity">auto_awesome</span>
+</div>
+<!-- Call to Action -->
+<button class="bg-primary text-on-primary font-label-lg text-label-lg px-8 py-4 rounded-full hover-lift flex items-center space-x-2 relative overflow-hidden group">
+<span class="relative z-10">Rút bài ngay</span>
+<span class="material-symbols-outlined relative z-10 transition-transform group-hover:translate-x-1">arrow_forward</span>
+<!-- Button shimmer effect -->
+<div class="absolute inset-0 -translate-x-full bg-gradient-to-r from-transparent via-white/20 to-transparent group-hover:animate-[shimmer_1.5s_infinite]"></div>
+</button>
+<style>
+            @keyframes shimmer { 100% { transform: translateX(100%); } }
+        </style>
+</main>
+<!-- BottomNavBar (Mobile Only) -->
+<nav class="bg-surface-container-lowest dark:bg-surface-dim docked full-width bottom-0 rounded-t-xl bg-surface-container-lowest dark:bg-surface-dim shadow-[0_-4px_6px_-1px_rgba(0,0,0,0.05)] shadow-lg fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-sm pb-safe pt-2 md:hidden h-[72px]">
+<a class="flex flex-col items-center justify-center bg-primary-container text-on-primary-container rounded-full px-4 py-1 scale-95 transition-transform duration-150" href="#">
+<span class="material-symbols-outlined mb-1" style="font-variation-settings: 'FILL' 1;">style</span>
+<span class="font-label-md text-label-md">Daily Card</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-outline-variant px-4 py-1 hover:bg-primary-fixed-dim/20 transition-all" href="#">
+<span class="material-symbols-outlined mb-1">history</span>
+<span class="font-label-md text-label-md">History</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-outline-variant px-4 py-1 hover:bg-primary-fixed-dim/20 transition-all" href="#">
+<span class="material-symbols-outlined mb-1">auto_awesome</span>
+<span class="font-label-md text-label-md">Collection</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-outline-variant px-4 py-1 hover:bg-primary-fixed-dim/20 transition-all" href="#">
+<span class="material-symbols-outlined mb-1">public</span>
+<span class="font-label-md text-label-md">Impact</span>
+</a>
+</nav>
+</body></html>

@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+
+<html lang="vi"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Thẻ Chi Tiết - Bộ bài Thẻ Tích Cực</title>
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:ital,opsz,wght@0,6..12,400;0,6..12,600;0,6..12,700;1,6..12,400&amp;family=Quicksand:wght@400;600;700&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Tailwind Configuration -->
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "on-tertiary": "#ffffff",
+                        "inverse-primary": "#95d4b3",
+                        "on-surface": "#1d1b18",
+                        "on-background": "#1d1b18",
+                        "primary-container": "#2d6a4f",
+                        "primary-fixed-dim": "#95d4b3",
+                        "primary": "#0f5238",
+                        "on-primary-container": "#a8e7c5",
+                        "primary-fixed": "#b1f0ce",
+                        "secondary-container": "#ff85a1",
+                        "on-primary": "#ffffff",
+                        "inverse-on-surface": "#f6f0ea",
+                        "outline-variant": "#bfc9c1",
+                        "on-tertiary-container": "#b4deff",
+                        "on-secondary-fixed-variant": "#81233f",
+                        "secondary-fixed": "#ffd9df",
+                        "on-tertiary-fixed": "#001e2e",
+                        "on-secondary-container": "#781b38",
+                        "tertiary-fixed": "#c8e6ff",
+                        "secondary-fixed-dim": "#ffb1c0",
+                        "on-error": "#ffffff",
+                        "surface-container": "#f3ede7",
+                        "surface-dim": "#dfd9d3",
+                        "surface-container-high": "#ede7e1",
+                        "on-primary-fixed-variant": "#0e5138",
+                        "on-primary-fixed": "#002114",
+                        "on-secondary-fixed": "#3f0016",
+                        "on-secondary": "#ffffff",
+                        "background": "#fff8f2",
+                        "surface": "#fff8f2",
+                        "inverse-surface": "#33302c",
+                        "on-tertiary-fixed-variant": "#004c6d",
+                        "outline": "#707973",
+                        "surface-container-lowest": "#ffffff",
+                        "secondary": "#a03b56",
+                        "tertiary-container": "#006590",
+                        "surface-container-low": "#f9f2ec",
+                        "surface-container-highest": "#e8e1db",
+                        "tertiary-fixed-dim": "#87ceff",
+                        "tertiary": "#004c6e",
+                        "surface-variant": "#e8e1db",
+                        "surface-bright": "#fff8f2",
+                        "error": "#ba1a1a",
+                        "error-container": "#ffdad6",
+                        "on-surface-variant": "#404943",
+                        "on-error-container": "#93000a",
+                        "surface-tint": "#2c694e"
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px",
+                        "2xl": "1.25rem",
+                        "3xl": "1.5rem"
+                    },
+                    spacing: {
+                        "gutter": "20px",
+                        "xs": "4px",
+                        "unit": "4px",
+                        "sm": "8px",
+                        "xxl": "64px",
+                        "xl": "40px",
+                        "lg": "24px",
+                        "md": "16px",
+                        "container-max": "1200px"
+                    },
+                    fontFamily: {
+                        "label-lg": ["Nunito Sans", "sans-serif"],
+                        "headline-md": ["Quicksand", "sans-serif"],
+                        "body-md": ["Nunito Sans", "sans-serif"],
+                        "body-lg": ["Nunito Sans", "sans-serif"],
+                        "headline-lg": ["Quicksand", "sans-serif"],
+                        "headline-lg-mobile": ["Quicksand", "sans-serif"],
+                        "label-md": ["Nunito Sans", "sans-serif"],
+                        "display": ["Quicksand", "sans-serif"]
+                    },
+                    fontSize: {
+                        "label-lg": ["14px", { lineHeight: "20px", letterSpacing: "0.05em", fontWeight: "700" }],
+                        "headline-md": ["24px", { lineHeight: "32px", fontWeight: "600" }],
+                        "body-md": ["16px", { lineHeight: "24px", fontWeight: "400" }],
+                        "body-lg": ["18px", { lineHeight: "28px", fontWeight: "400" }],
+                        "headline-lg": ["32px", { lineHeight: "40px", fontWeight: "700" }],
+                        "headline-lg-mobile": ["28px", { lineHeight: "36px", fontWeight: "700" }],
+                        "label-md": ["12px", { lineHeight: "16px", fontWeight: "600" }],
+                        "display": ["48px", { lineHeight: "56px", letterSpacing: "-0.02em", fontWeight: "700" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        /* Tactile Minimalism Custom Styles */
+        body {
+            background-color: theme('colors.surface');
+            color: theme('colors.on-surface');
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+
+        /* Ambient Softness Shadows */
+        .shadow-level-2 {
+            box-shadow: 0 0 0 1px rgba(0,0,0,0.02);
+        }
+        
+        .shadow-level-3 {
+            box-shadow: 0 4px 6px -1px rgba(0,0,0,0.05), 0 10px 15px -3px rgba(0,0,0,0.03);
+        }
+
+        /* Grain Overlay for Paper Texture */
+        .grain-overlay {
+            position: absolute;
+            inset: 0;
+            opacity: 0.04;
+            pointer-events: none;
+            background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
+            z-index: 10;
+        }
+
+        /* Organic Background Gradient */
+        .bg-organic-blue {
+            background: radial-gradient(circle at top left, theme('colors.tertiary-fixed') 0%, transparent 60%),
+                        radial-gradient(circle at bottom right, theme('colors.surface-container-low') 0%, theme('colors.surface') 100%);
+        }
+
+        /* Micro-interactions */
+        .btn-lift {
+            transition: transform 0.2s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.2s ease;
+        }
+        .btn-lift:hover, .btn-lift:active {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 12px -2px rgba(45, 106, 79, 0.15);
+        }
+
+        /* Confetti Animation */
+        .confetti {
+            position: absolute;
+            width: 8px;
+            height: 8px;
+            background-color: #f00;
+            border-radius: 50%;
+            pointer-events: none;
+            z-index: 100;
+            animation: fall 1s ease-out forwards;
+        }
+
+        @keyframes fall {
+            0% { transform: translateY(0) scale(1) rotate(0deg); opacity: 1; }
+            100% { transform: translateY(100px) scale(0) rotate(360deg); opacity: 0; }
+        }
+    </style>
+</head>
+<body class="min-h-screen relative flex flex-col items-center justify-center overflow-x-hidden bg-organic-blue">
+<!-- Top Action (Contextual Back, Nav Suppressed per guidelines) -->
+<div class="fixed top-0 left-0 w-full z-50 flex justify-between items-center px-gutter py-md max-w-container-max mx-auto">
+<button aria-label="Go back" class="p-2 rounded-full hover:bg-surface-container-high transition-colors text-on-surface-variant flex items-center justify-center">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">arrow_back</span>
+</button>
+</div>
+<!-- Main Canvas -->
+<main class="w-full max-w-md px-gutter py-xxl flex-1 flex flex-col items-center justify-center z-20 relative">
+<!-- The Card -->
+<article class="w-full bg-surface-container-lowest rounded-3xl shadow-level-3 relative overflow-hidden flex flex-col transform transition-transform duration-500 ease-out">
+<!-- Grain Texture -->
+<div class="grain-overlay rounded-3xl"></div>
+<!-- Category Ribbon -->
+<div class="h-2 w-full bg-tertiary-container absolute top-0 left-0"></div>
+<div class="p-lg flex flex-col gap-lg z-20 relative mt-sm">
+<!-- Header / Category -->
+<header class="flex items-center gap-2 text-tertiary">
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">groups</span>
+<span class="font-label-lg text-label-lg uppercase tracking-wider text-tertiary">Màu Xanh dương - Cộng đồng</span>
+</header>
+<!-- Illustration Placeholder -->
+<figure class="w-full h-48 md:h-56 bg-surface-container rounded-2xl overflow-hidden relative flex items-center justify-center shadow-level-2">
+<img alt="Illustration of a person smiling" class="w-full h-full object-cover opacity-90 mix-blend-multiply" data-alt="A stylized, warm, and approachable vector illustration of a friendly person giving a gentle, genuine smile, set against a soft, abstract background with organic, flowing shapes. The color palette features soothing pastel blues, warm creams, and subtle earthy tones, reflecting a 'tactile minimalism' aesthetic. The overall mood is encouraging, mindful, and community-focused, mimicking the style of high-quality modern editorial illustration or a beautifully printed wellness card deck. Soft lighting and minimal line work." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDXTdNm33KvcgJBE2ehkzVklmvFeQyJa3IN4hyvUqPE9OY80Xg6hVQXAWGiPilrS9W4tnwSu3_D0gdo8fXu-1hFH_9n-iakySrEzxRv7Y9TbIU_3pqJ3OCdsOgF_lXHBWKpAYZD15-FE8Z1U_x9-O5SYMlut-3D7wFtsIuAWVtuOpNx8b_4Qldo51rTFirEKtUrTc7zzrloxfyui0hJnAhEMhfK7Ox2L9SRBDs-2VB9TI9sMaA4IXyplzS6DsdnRBehAKls4McA2QRj"/>
+</figure>
+<!-- Content Area -->
+<section class="flex flex-col gap-sm text-center px-sm">
+<h1 class="font-headline-lg-mobile md:font-headline-lg text-headline-lg-mobile md:text-headline-lg text-on-surface">
+                        Mỉm cười với người giữ xe
+                    </h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant mt-2">
+                        Một nụ cười chân thành không tốn phí nhưng có thể làm bừng sáng cả ngày của một ai đó.
+                    </p>
+</section>
+<!-- Quote Section -->
+<blockquote class="mt-md bg-surface-container-low p-md rounded-xl border border-surface-container-highest shadow-level-2 relative">
+<span class="material-symbols-outlined absolute -top-3 -left-2 text-tertiary-container opacity-20 text-[40px]">format_quote</span>
+<p class="font-body-md text-body-md italic text-on-surface-variant text-center relative z-10">
+                        "Sự tử tế là ngôn ngữ mà người điếc có thể nghe và người mù có thể thấy."
+                    </p>
+<footer class="font-label-md text-label-md text-center text-outline mt-2">— Mark Twain</footer>
+</blockquote>
+</div>
+</article>
+<!-- Action Area (Floating slightly below card) -->
+<div class="w-full flex flex-col gap-md mt-xl z-20 px-sm">
+<button class="btn-lift w-full py-4 px-6 bg-primary-container text-on-primary-container font-label-lg text-label-lg rounded-full flex items-center justify-center gap-2 relative overflow-hidden" id="completeBtn">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+                Tôi đã hoàn thành
+            </button>
+<button class="btn-lift w-full py-3 px-6 bg-transparent border-2 border-outline-variant text-on-surface-variant font-label-lg text-label-lg rounded-full flex items-center justify-center gap-2 hover:bg-surface-container-low transition-colors">
+<span class="material-symbols-outlined">share</span>
+                Chia sẻ lên Story
+            </button>
+</div>
+</main>
+<!-- JavaScript for Micro-interactions -->
+<script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const completeBtn = document.getElementById('completeBtn');
+            
+            completeBtn.addEventListener('click', function(e) {
+                // Subtle press effect
+                this.style.transform = 'scale(0.96)';
+                setTimeout(() => {
+                    this.style.transform = 'translateY(-2px)'; // Return to hover state
+                }, 150);
+
+                // Simple JS Confetti effect
+                const rect = this.getBoundingClientRect();
+                const centerX = rect.left + rect.width / 2;
+                const topY = rect.top;
+
+                const colors = ['#a8e7c5', '#95d4b3', '#2d6a4f', '#b1f0ce', '#ffd9df'];
+
+                for (let i = 0; i < 20; i++) {
+                    createParticle(centerX, topY, colors[Math.floor(Math.random() * colors.length)]);
+                }
+            });
+
+            function createParticle(x, y, color) {
+                const particle = document.createElement('div');
+                particle.classList.add('confetti');
+                document.body.appendChild(particle);
+
+                // Randomize trajectory
+                const angle = Math.random() * Math.PI * 2;
+                const velocity = 50 + Math.random() * 100;
+                const size = 6 + Math.random() * 6;
+                
+                particle.style.backgroundColor = color;
+                particle.style.width = `${size}px`;
+                particle.style.height = `${size}px`;
+                particle.style.left = `${x}px`;
+                particle.style.top = `${y}px`;
+
+                // Animate using Web Animations API for better performance
+                const animation = particle.animate([
+                    { transform: `translate(0, 0) scale(1) rotate(0deg)`, opacity: 1 },
+                    { transform: `translate(${Math.cos(angle) * velocity}px, ${Math.sin(angle) * velocity - 150}px) scale(0) rotate(${Math.random() * 360}deg)`, opacity: 0 }
+                ], {
+                    duration: 600 + Math.random() * 400,
+                    easing: 'cubic-bezier(0.25, 1, 0.5, 1)',
+                    fill: 'forwards'
+                });
+
+                animation.onfinish = () => particle.remove();
+            }
+        });
+    </script>
+</body></html>

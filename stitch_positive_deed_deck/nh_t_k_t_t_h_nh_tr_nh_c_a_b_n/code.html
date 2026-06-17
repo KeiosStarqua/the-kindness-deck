@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+
+<html lang="vi"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Nhật ký Tử tế - Bộ bài Thẻ Tích Cực</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:opsz,wght@6..12,400;6..12,600;6..12,700&amp;family=Quicksand:wght@400;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .material-symbols-outlined.fill-icon {
+            font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        
+        /* Tactile grain texture */
+        .bg-grain {
+            position: relative;
+        }
+        .bg-grain::before {
+            content: "";
+            position: absolute;
+            top: 0; left: 0; right: 0; bottom: 0;
+            opacity: 0.03;
+            pointer-events: none;
+            background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "on-tertiary": "#ffffff",
+                        "inverse-primary": "#95d4b3",
+                        "on-surface": "#1d1b18",
+                        "on-background": "#1d1b18",
+                        "primary-container": "#2d6a4f",
+                        "primary-fixed-dim": "#95d4b3",
+                        "primary": "#0f5238",
+                        "on-primary-container": "#a8e7c5",
+                        "primary-fixed": "#b1f0ce",
+                        "secondary-container": "#ff85a1",
+                        "on-primary": "#ffffff",
+                        "inverse-on-surface": "#f6f0ea",
+                        "outline-variant": "#bfc9c1",
+                        "on-tertiary-container": "#b4deff",
+                        "on-secondary-fixed-variant": "#81233f",
+                        "secondary-fixed": "#ffd9df",
+                        "on-tertiary-fixed": "#001e2e",
+                        "on-secondary-container": "#781b38",
+                        "tertiary-fixed": "#c8e6ff",
+                        "secondary-fixed-dim": "#ffb1c0",
+                        "on-error": "#ffffff",
+                        "surface-container": "#f3ede7",
+                        "surface-dim": "#dfd9d3",
+                        "surface-container-high": "#ede7e1",
+                        "on-primary-fixed-variant": "#0e5138",
+                        "on-primary-fixed": "#002114",
+                        "on-secondary-fixed": "#3f0016",
+                        "on-secondary": "#ffffff",
+                        "background": "#fff8f2",
+                        "surface": "#fff8f2",
+                        "inverse-surface": "#33302c",
+                        "on-tertiary-fixed-variant": "#004c6d",
+                        "outline": "#707973",
+                        "surface-container-lowest": "#ffffff",
+                        "secondary": "#a03b56",
+                        "tertiary-container": "#006590",
+                        "surface-container-low": "#f9f2ec",
+                        "surface-container-highest": "#e8e1db",
+                        "tertiary-fixed-dim": "#87ceff",
+                        "tertiary": "#004c6e",
+                        "surface-variant": "#e8e1db",
+                        "surface-bright": "#fff8f2",
+                        "error": "#ba1a1a",
+                        "error-container": "#ffdad6",
+                        "on-surface-variant": "#404943",
+                        "on-error-container": "#93000a",
+                        "surface-tint": "#2c694e"
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    spacing: {
+                        "gutter": "20px",
+                        "xs": "4px",
+                        "unit": "4px",
+                        "sm": "8px",
+                        "xxl": "64px",
+                        "xl": "40px",
+                        "lg": "24px",
+                        "md": "16px",
+                        "container-max": "1200px"
+                    },
+                    fontFamily: {
+                        "label-lg": ["Nunito Sans"],
+                        "headline-md": ["Quicksand"],
+                        "body-md": ["Nunito Sans"],
+                        "body-lg": ["Nunito Sans"],
+                        "headline-lg": ["Quicksand"],
+                        "headline-lg-mobile": ["Quicksand"],
+                        "label-md": ["Nunito Sans"],
+                        "display": ["Quicksand"]
+                    },
+                    fontSize: {
+                        "label-lg": ["14px", { lineHeight: "20px", letterSpacing: "0.05em", fontWeight: "700" }],
+                        "headline-md": ["24px", { lineHeight: "32px", fontWeight: "600" }],
+                        "body-md": ["16px", { lineHeight: "24px", fontWeight: "400" }],
+                        "body-lg": ["18px", { lineHeight: "28px", fontWeight: "400" }],
+                        "headline-lg": ["32px", { lineHeight: "40px", fontWeight: "700" }],
+                        "headline-lg-mobile": ["28px", { lineHeight: "36px", fontWeight: "700" }],
+                        "label-md": ["12px", { lineHeight: "16px", fontWeight: "600" }],
+                        "display": ["48px", { lineHeight: "56px", letterSpacing: "-0.02em", fontWeight: "700" }]
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-background text-on-background font-body-md text-body-md min-h-screen flex flex-col antialiased selection:bg-primary-fixed selection:text-on-primary-fixed">
+<!-- TopAppBar -->
+<header class="bg-surface dark:bg-surface bg-surface-container-low dark:bg-surface-container shadow-sm fixed top-0 left-0 w-full z-50 flex justify-between items-center px-gutter py-md max-w-container-max mx-auto">
+<div class="flex items-center gap-sm">
+<span class="material-symbols-outlined text-primary text-[28px] hidden md:block">favorite</span>
+<h1 class="font-headline-md text-headline-md font-bold text-primary dark:text-primary-fixed-dim tracking-tight">Bộ bài Thẻ Tích Cực</h1>
+</div>
+<!-- Desktop Nav -->
+<nav class="hidden md:flex items-center gap-xl">
+<a class="text-on-surface-variant dark:text-outline font-medium pb-1 hover:text-primary-container transition-colors duration-200" href="#">Home</a>
+<a class="text-primary dark:text-primary-fixed-dim border-b-2 border-primary font-bold pb-1 translate-y-0.5 transition-transform hover:text-primary-container duration-200" href="#">History</a>
+</nav>
+<div class="flex items-center gap-sm md:gap-md">
+<div class="flex items-center gap-xs text-on-surface-variant bg-surface-container-high px-3 py-1 rounded-full">
+<span class="material-symbols-outlined text-[18px]">local_fire_department</span>
+<span class="font-label-md text-label-md">Streak: 5</span>
+</div>
+<div class="flex items-center gap-xs text-primary bg-primary-fixed px-3 py-1 rounded-full">
+<span class="material-symbols-outlined text-[18px]">stars</span>
+<span class="font-label-md text-label-md">250 pts</span>
+</div>
+</div>
+</header>
+<!-- Main Content Canvas -->
+<main class="flex-grow pt-[88px] pb-[100px] md:pb-xl px-gutter max-w-container-max mx-auto w-full relative">
+<!-- Page Header -->
+<div class="mt-lg mb-xl">
+<h2 class="font-headline-lg-mobile md:font-headline-lg text-headline-lg-mobile md:text-headline-lg text-primary mb-xs">Nhật ký Tử tế</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">Nhìn lại những hành động nhỏ bé đã tạo nên thay đổi lớn.</p>
+</div>
+<!-- Khu vườn của bạn (Garden Tracker) -->
+<section class="bg-surface-container-lowest rounded-xl p-lg md:p-xl mb-xl shadow-sm border border-surface-container-highest relative overflow-hidden flex flex-col md:flex-row items-center gap-lg bg-grain">
+<div class="flex-1 flex flex-col justify-center z-10 text-center md:text-left">
+<h3 class="font-headline-md text-headline-md text-on-surface mb-sm">Khu vườn của bạn</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-md max-w-md">Mỗi hành động tử tế là một giọt nước nuôi dưỡng khu vườn tâm hồn. Bạn đang làm rất tốt!</p>
+<div class="inline-flex items-center gap-sm bg-primary-container/20 text-primary-container px-4 py-2 rounded-full w-fit mx-auto md:mx-0">
+<span class="material-symbols-outlined fill-icon text-primary">eco</span>
+<span class="font-label-lg text-label-lg">Cây đang vươn mầm (Mức 2)</span>
+</div>
+</div>
+<div class="w-full md:w-1/2 h-48 md:h-64 rounded-lg overflow-hidden relative z-10 shadow-[0_10px_15px_-3px_rgba(0,0,0,0.03)] border border-surface-container-low">
+<div class="bg-cover bg-center w-full h-full transform hover:scale-105 transition-transform duration-700 ease-in-out" data-alt="A softly lit, beautifully rendered minimalist 3D illustration of a small, healthy green plant growing out of a small mound of rich dark soil on a pristine cream background. The style is modern, approachable, and tactile, using a light mode aesthetic with soft ambient shadows. The plant has vibrant emerald green leaves, conveying growth, positive energy, and mindfulness." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAGurJ8mhr94_0dEKOugGm6pP-ycCwIy0HK-n2q3NUDevKIgVK6iKG36wknNNLzl06HzxRvH2IqJWmkPWfyWsp1W2wS11Zz9hQ7G33r4_-7Z5a82Px_AlOJrKYSOOLhb2ya4q_qz1c9iF6tXMTJpEqntEIQOxrjXyLcLh18j0WMEsLYASgA_DIa0ppGMdl4AvbzSMkyq4Grr893U_xuorDhgRZTIMaw_K-HymWJb41EpJIcSsuAFmx1SyKGw0zI_byQwO3tmTvdCnli')"></div>
+</div>
+<!-- Decorative background shapes -->
+<div class="absolute -top-20 -right-20 w-64 h-64 bg-primary-fixed-dim/20 rounded-full blur-3xl z-0"></div>
+<div class="absolute -bottom-20 -left-20 w-48 h-48 bg-secondary-fixed/30 rounded-full blur-2xl z-0"></div>
+</section>
+<!-- Filters -->
+<section class="mb-lg sticky top-[72px] z-30 bg-background/80 backdrop-blur-md py-sm -mx-gutter px-gutter">
+<div class="flex overflow-x-auto pb-2 scrollbar-hide gap-sm items-center">
+<button class="shrink-0 bg-primary text-on-primary rounded-full px-5 py-2 font-label-md text-label-md transition-transform hover:-translate-y-0.5 shadow-[0_4px_6px_-1px_rgba(45,106,79,0.2)]">Tất cả</button>
+<button class="shrink-0 bg-surface-container-lowest text-on-surface rounded-full px-5 py-2 font-label-md text-label-md border border-surface-container-highest hover:bg-surface-variant transition-colors">Bản thân</button>
+<button class="shrink-0 bg-surface-container-lowest text-on-surface rounded-full px-5 py-2 font-label-md text-label-md border border-surface-container-highest hover:bg-surface-variant transition-colors">Người thân</button>
+<button class="shrink-0 bg-surface-container-lowest text-on-surface rounded-full px-5 py-2 font-label-md text-label-md border border-surface-container-highest hover:bg-surface-variant transition-colors">Cộng đồng</button>
+<button class="shrink-0 bg-surface-container-lowest text-on-surface rounded-full px-5 py-2 font-label-md text-label-md border border-surface-container-highest hover:bg-surface-variant transition-colors">Công việc</button>
+</div>
+</section>
+<!-- Completed Grid -->
+<section class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-md">
+<!-- Card 1: Bản thân -->
+<article class="bg-surface-container-lowest rounded-xl p-md flex flex-col relative overflow-hidden border border-surface-container-highest hover:shadow-[0_10px_15px_-3px_rgba(0,0,0,0.05)] hover:-translate-y-1 transition-all duration-300 bg-grain group cursor-pointer">
+<div class="absolute top-0 left-0 w-full h-1 bg-primary opacity-80 group-hover:opacity-100 transition-opacity"></div>
+<div class="flex justify-between items-start mb-sm">
+<div class="w-10 h-10 rounded-full bg-primary-fixed/30 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined">self_improvement</span>
+</div>
+<span class="font-label-md text-label-md text-on-surface-variant bg-surface-container-low px-2 py-1 rounded">24 Thg 10</span>
+</div>
+<h4 class="font-headline-md text-headline-md text-on-surface mb-xs leading-tight">Dành 15 phút thiền định vào buổi sáng</h4>
+<div class="mt-auto pt-md flex items-center justify-between">
+<span class="font-label-md text-label-md text-primary bg-primary-fixed/20 px-2 py-0.5 rounded-sm">Bản thân</span>
+<span class="material-symbols-outlined text-outline-variant text-[20px] group-hover:text-primary transition-colors">arrow_forward</span>
+</div>
+</article>
+<!-- Card 2: Người thân -->
+<article class="bg-surface-container-lowest rounded-xl p-md flex flex-col relative overflow-hidden border border-surface-container-highest hover:shadow-[0_10px_15px_-3px_rgba(0,0,0,0.05)] hover:-translate-y-1 transition-all duration-300 bg-grain group cursor-pointer">
+<div class="absolute top-0 left-0 w-full h-1 bg-secondary-container opacity-80 group-hover:opacity-100 transition-opacity"></div>
+<div class="flex justify-between items-start mb-sm">
+<div class="w-10 h-10 rounded-full bg-secondary-fixed/50 flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined">diversity_1</span>
+</div>
+<span class="font-label-md text-label-md text-on-surface-variant bg-surface-container-low px-2 py-1 rounded">23 Thg 10</span>
+</div>
+<h4 class="font-headline-md text-headline-md text-on-surface mb-xs leading-tight">Gọi điện hỏi thăm sức khỏe ông bà</h4>
+<div class="mt-auto pt-md flex items-center justify-between">
+<span class="font-label-md text-label-md text-secondary bg-secondary-fixed/30 px-2 py-0.5 rounded-sm">Người thân</span>
+<span class="material-symbols-outlined text-outline-variant text-[20px] group-hover:text-secondary transition-colors">arrow_forward</span>
+</div>
+</article>
+<!-- Card 3: Cộng đồng -->
+<article class="bg-surface-container-lowest rounded-xl p-md flex flex-col relative overflow-hidden border border-surface-container-highest hover:shadow-[0_10px_15px_-3px_rgba(0,0,0,0.05)] hover:-translate-y-1 transition-all duration-300 bg-grain group cursor-pointer">
+<div class="absolute top-0 left-0 w-full h-1 bg-tertiary-container opacity-80 group-hover:opacity-100 transition-opacity"></div>
+<div class="flex justify-between items-start mb-sm">
+<div class="w-10 h-10 rounded-full bg-tertiary-fixed/40 flex items-center justify-center text-tertiary">
+<span class="material-symbols-outlined">volunteer_activism</span>
+</div>
+<span class="font-label-md text-label-md text-on-surface-variant bg-surface-container-low px-2 py-1 rounded">21 Thg 10</span>
+</div>
+<h4 class="font-headline-md text-headline-md text-on-surface mb-xs leading-tight">Nhặt rác tại công viên gần nhà</h4>
+<div class="mt-auto pt-md flex items-center justify-between">
+<span class="font-label-md text-label-md text-tertiary bg-tertiary-fixed/30 px-2 py-0.5 rounded-sm">Cộng đồng</span>
+<span class="material-symbols-outlined text-outline-variant text-[20px] group-hover:text-tertiary transition-colors">arrow_forward</span>
+</div>
+</article>
+<!-- Card 4: Công việc -->
+<article class="bg-surface-container-lowest rounded-xl p-md flex flex-col relative overflow-hidden border border-surface-container-highest hover:shadow-[0_10px_15px_-3px_rgba(0,0,0,0.05)] hover:-translate-y-1 transition-all duration-300 bg-grain group cursor-pointer">
+<div class="absolute top-0 left-0 w-full h-1 bg-surface-tint opacity-80 group-hover:opacity-100 transition-opacity"></div>
+<div class="flex justify-between items-start mb-sm">
+<div class="w-10 h-10 rounded-full bg-primary-fixed/20 flex items-center justify-center text-surface-tint">
+<span class="material-symbols-outlined">work</span>
+</div>
+<span class="font-label-md text-label-md text-on-surface-variant bg-surface-container-low px-2 py-1 rounded">20 Thg 10</span>
+</div>
+<h4 class="font-headline-md text-headline-md text-on-surface mb-xs leading-tight">Giúp đỡ đồng nghiệp mới làm quen hệ thống</h4>
+<div class="mt-auto pt-md flex items-center justify-between">
+<span class="font-label-md text-label-md text-surface-tint bg-primary-fixed/10 px-2 py-0.5 rounded-sm">Công việc</span>
+<span class="material-symbols-outlined text-outline-variant text-[20px] group-hover:text-surface-tint transition-colors">arrow_forward</span>
+</div>
+</article>
+<!-- Card 5: Bản thân -->
+<article class="bg-surface-container-lowest rounded-xl p-md flex flex-col relative overflow-hidden border border-surface-container-highest hover:shadow-[0_10px_15px_-3px_rgba(0,0,0,0.05)] hover:-translate-y-1 transition-all duration-300 bg-grain group cursor-pointer">
+<div class="absolute top-0 left-0 w-full h-1 bg-primary opacity-80 group-hover:opacity-100 transition-opacity"></div>
+<div class="flex justify-between items-start mb-sm">
+<div class="w-10 h-10 rounded-full bg-primary-fixed/30 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined">book</span>
+</div>
+<span class="font-label-md text-label-md text-on-surface-variant bg-surface-container-low px-2 py-1 rounded">18 Thg 10</span>
+</div>
+<h4 class="font-headline-md text-headline-md text-on-surface mb-xs leading-tight">Đọc 20 trang sách truyền cảm hứng</h4>
+<div class="mt-auto pt-md flex items-center justify-between">
+<span class="font-label-md text-label-md text-primary bg-primary-fixed/20 px-2 py-0.5 rounded-sm">Bản thân</span>
+<span class="material-symbols-outlined text-outline-variant text-[20px] group-hover:text-primary transition-colors">arrow_forward</span>
+</div>
+</article>
+</section>
+<!-- Empty State (Hidden by default, structure provided) -->
+<section class="hidden flex-col items-center justify-center py-xxl text-center">
+<div class="w-24 h-24 bg-surface-container-high rounded-full flex items-center justify-center mb-md shadow-inner">
+<span class="material-symbols-outlined text-[48px] text-outline">history_edu</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-xs">Chưa có thẻ nào</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-lg">Bắt đầu hành trình tử tế ngay hôm nay!</p>
+<button class="bg-primary text-on-primary font-label-lg text-label-lg px-6 py-3 rounded-full hover:-translate-y-0.5 transition-transform shadow-[0_4px_6px_-1px_rgba(45,106,79,0.2)]">Rút thẻ mới</button>
+</section>
+</main>
+<!-- BottomNavBar -->
+<nav class="bg-surface-container-lowest dark:bg-surface-dim shadow-[0_-4px_6px_-1px_rgba(0,0,0,0.05)] shadow-lg fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-sm pb-safe pt-2 md:hidden rounded-t-xl pb-4">
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-outline-variant px-4 py-1 hover:bg-primary-fixed-dim/20 transition-all rounded-full group" href="#">
+<span class="material-symbols-outlined mb-1 group-hover:text-primary transition-colors">style</span>
+<span class="font-label-md text-label-md group-hover:text-primary transition-colors">Daily Card</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-primary-container text-on-primary-container rounded-full px-4 py-1 scale-95 transition-transform duration-150" href="#">
+<span class="material-symbols-outlined mb-1 fill-icon">history</span>
+<span class="font-label-md text-label-md">History</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-outline-variant px-4 py-1 hover:bg-primary-fixed-dim/20 transition-all rounded-full group" href="#">
+<span class="material-symbols-outlined mb-1 group-hover:text-primary transition-colors">auto_awesome</span>
+<span class="font-label-md text-label-md group-hover:text-primary transition-colors">Collection</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-outline-variant px-4 py-1 hover:bg-primary-fixed-dim/20 transition-all rounded-full group" href="#">
+<span class="material-symbols-outlined mb-1 group-hover:text-primary transition-colors">public</span>
+<span class="font-label-md text-label-md group-hover:text-primary transition-colors">Impact</span>
+</a>
+</nav>
+</body></html>
